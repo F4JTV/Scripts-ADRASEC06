@@ -1,0 +1,6 @@
+python3 ./cospas_generator_dec406.py --format iq --lat "43°45'12.5\"N" --lon "7°25'30.2\"E" --freq-deviation 2000 -o balise.iq
+hackrf_transfer -t balise.iq -f 433025000 -s 2000000 -x 40 -l 10 -a 1
+
+python3 ./balise_exercice_121375000Hz.py
+
+python3 ./pocsagtx_hackrf.py
